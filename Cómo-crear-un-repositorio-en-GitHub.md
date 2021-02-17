@@ -1,4 +1,4 @@
-Crear un repositorio en GitHub es el primer paso para comenzar a trabajar en un proyecto que requiere programación colaborativa de código. Los repositorios de GitHub son equivalentes a una carpeta compartida, todos los archivos del repositorio (o carpeta) estarán disponibles en línea y en las computadoras de las personas que hayan ![https://github.com/IntersectaOrg/programacion/wiki/C%C3%B3mo-clonar-un-repositorio-en-GitHub](clonado) el repositorio en sus propios equipos. Los siguientes pasos muestran cómo crear un repositorio en GitHub. 
+Crear un repositorio en GitHub es el primer paso para comenzar a trabajar en un proyecto que requiere programación colaborativa de código. Los repositorios de GitHub son equivalentes a una carpeta compartida, todos los archivos del repositorio (o carpeta) estarán disponibles en línea y en las computadoras de las personas que hayan [clonado](https://github.com/IntersectaOrg/programacion/wiki/C%C3%B3mo-clonar-un-repositorio-en-GitHub) el repositorio en sus propios equipos. Los siguientes pasos muestran cómo crear un repositorio en GitHub. 
 
 
 **1.** Entra a la página de [Intersecta en GitHub](https://github.com/IntersectaOrg).
