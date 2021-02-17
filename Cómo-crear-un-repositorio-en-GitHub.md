@@ -7,7 +7,7 @@ Crear un repositorio en GitHub es el primer paso para comenzar a trabajar en un 
 
 ![](https://github.com/IntersectaOrg/documentos_organizacionales/blob/main/repositorio-1.png)
 
-**3.** Una vez en el menú para un nuevo repositorio, define el nombre del repositorio (lo recomendado es utilizar guiones en vez de espacios). También puedes añadir una descripción del repositorio que acabas de creer, establecer si el repositorio será público o privado y añadir archivos para la gestión del mismo. 
+**3.** Una vez en el menú para un nuevo repositorio, define el nombre que quieres que tenga (lo recomendado es utilizar guiones en vez de espacios). También puedes añadir una descripción del repositorio que acabas de creer, establecer si el repositorio será público o privado y añadir archivos para la gestión del mismo. 
 
 ![](https://github.com/IntersectaOrg/documentos_organizacionales/blob/main/repositorio-2.png)
 
