@@ -1,0 +1,1 @@
+![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/Logo_INTR_B_800_px.png)
