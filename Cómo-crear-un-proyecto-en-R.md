@@ -1,3 +1,1 @@
-Utilizar proyectos de R facilita el trabajo de programación pues sincroniza las direcciones de los archivos que utilizará y generará tu código. Combinado con los repositorios de GitHub, los proyectos de R permiten un trabajo mucho más eficiente. 
-
-Aquí están los pasos para crear un proyecto de R en un repositorio que aún no lo tenga. 
+Utilizar proyectos de R facilita el trabajo de programación pues sincroniza las direcciones de los archivos que utilizará y generará tu código. Combinado con los repositorios de GitHub, los proyectos de R permiten un trabajo mucho más eficiente. Si ya [creaste un repositorio](https://github.com/IntersectaOrg/programacion/wiki/C%C3%B3mo-crear-un-repositorio-en-GitHub) y lo [clonaste en tu equipo](https://github.com/IntersectaOrg/programacion/wiki/C%C3%B3mo-clonar-un-repositorio-en-GitHub) es momento de crear un proyecto de R para el mismo. Aquí están los pasos. 
