@@ -6,3 +6,4 @@ Aquí encontrarás guías rápidas sobre las herramientas utilizadas para el an�
 * [Cómo clonar un repositorio en GitHub](https://github.com/IntersectaOrg/documentos_organizacionales/wiki/C%C3%B3mo-clonar-un-repositorio-en-GitHub)
 * [Cómo crear un proyecto en R](https://github.com/IntersectaOrg/documentos_organizacionales/wiki/C%C3%B3mo-crear-un-proyecto-en-R)
 * [Cómo hacer una contribución a un repositorio desde mi computadora](https://github.com/IntersectaOrg/documentos_organizacionales/wiki/C%C3%B3mo-hacer-una-contribuci%C3%B3n-desde-mi-computadora-al-repositorio-compartido-de-GitHub-(pull-y-push-requests))
+* [Materiales adicionales](https://github.com/IntersectaOrg/practicas_programacion/wiki/Materiales-adicionales)
