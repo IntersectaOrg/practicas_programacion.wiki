@@ -1,4 +1,4 @@
-* [Bienvenida a la wiki](https://github.com/IntersectaOrg/documentos_organizacionales/wiki/Bienvenida)
+* [Bienvenida a la wiki](https://github.com/IntersectaOrg/programacion/wiki)
 * [Cómo crear un repositorio en GitHub](https://github.com/IntersectaOrg/documentos_organizacionales/wiki/C%C3%B3mo-crear-un-repositorio-en-GitHub)
 * [Cómo clonar un repositorio en GitHub](https://github.com/IntersectaOrg/documentos_organizacionales/wiki/C%C3%B3mo-clonar-un-repositorio-en-GitHub)
 * [Cómo crear un proyecto en R](https://github.com/IntersectaOrg/documentos_organizacionales/wiki/C%C3%B3mo-crear-un-proyecto-en-R)
