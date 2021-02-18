@@ -19,6 +19,6 @@ Crear un repositorio en GitHub es el primer paso para comenzar a trabajar en un 
 
 ![](https://github.com/IntersectaOrg/documentos_organizacionales/blob/main/figs/repositorio-4.png)
 
-Para manejar el nuevo repositorio desde tu computadora, tendrás que clonarlo en tu equipo. [Aquí](https://github.com/IntersectaOrg/documentos_organizacionales/wiki/C%C3%B3mo-clonar-un-repositorio-en-GitHub) puedes revisar cómo hacerlo. 
+Para manejar el nuevo repositorio desde tu computadora, tendrás que clonarlo en tu equipo. [Aquí](https://github.com/IntersectaOrg/documentos_organizacionales/wiki/C%C3%B3mo-clonar-un-repositorio-en-GitHub) puedes revisar cómo hacerlo. Una vez que hayas clonado el repositorio y quieras subir tus primeros documentos, [haz tu primera contribución. ](https://github.com/IntersectaOrg/practicas_programacion/wiki/C%C3%B3mo-hacer-una-contribuci%C3%B3n-desde-mi-computadora-al-repositorio-compartido-de-GitHub-(pull-y-push-requests))
  
 
