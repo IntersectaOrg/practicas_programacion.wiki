@@ -4,38 +4,38 @@ Aquí están los pasos para hacer tu contribución desde GitHub Desktop:
 
 **1.** Revisa la carpeta correspondiente al repositorio de tu proyecto y asegúrate de que todos los documentos (códigos, bases de datos, reportes, etcétera) estén ordenados tal cual como deseas subirlos. 
 
-![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/figs/commit-2.png)
+![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/04_figs/commit-2.png)
 
 **Nota:** Estos cambios y archivos se encuentran sólo en tu computadora, el repositorio en línea no está actualizado. Como puedes ver, los archivos de la computadora no están en línea (aún).   
 
-![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/figs/commit-1.png)
+![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/04_figs/commit-1.png)
 
 
 
 **2.** Abre GitHub Desktop. Selecciona la pestaña de “Current repository”.
 
-![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/figs/commit-3.png)
+![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/04_figs/commit-3.png)
 
 **3.** Selecciona el repositorio en donde estuviste trabajando y que ahora quieres actualizar. 
 
-![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/figs/commit-4.png)
+![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/04_figs/commit-4.png)
 
 **4.** En el panel verás todos los cambios que hayas realizado. Selecciona sólo los cambios que deseas subir al repositorio en línea. En este caso, subiremos el proyecto de R, el código de limpieza de los datos, la base de datos cruda, la base de datos limpia y el archivo de R Markdown para generar un reporte. 
 
-![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/figs/commit-5.png)
+![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/04_figs/commit-5.png)
 
 **5.** Una vez que hayas seleccionado los archivos que deseas subir, añade un resumen y una descripción para tu contribución. 
 
-![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/figs/commit-6.png)
+![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/04_figs/commit-6.png)
 
 **6.** Presiona “Commit to main”.
 
-![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/figs/commit-7.png)
+![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/04_figs/commit-7.png)
 
 **7.** Los archivos se procesarán y cargarán, ahora sólo presiona “Push origin” para sincronizar la contribución. 
 
-![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/figs/commit-9.png)
+![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/04_figs/commit-9.png)
 
 **8.** ¡Tus archivos locales ya están en línea! Recuerda avisar a tus compañeras que hagan el pull request para que tengan tus documentos actualizados en sus propias computadoras.
 
-![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/figs/commit-10.png)
+![](https://github.com/IntersectaOrg/practicas_programacion/blob/main/04_figs/commit-10.png)
